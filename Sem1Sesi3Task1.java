@@ -15,12 +15,15 @@ public class Sem1Sesi3Task1 {
         System.out.print("Masukkan Nama: ");
         String nama = input.nextLine();
         System.out.print("Masukkan Umur: ");
-        int umur = input.nextInt();
+        int umur = input.nextInt(); // 25. \n. \n
         input.nextLine(); 
         System.out.print("Masukkan Tempat Tinggal: ");
-        String tempat_tinggal = input.nextLine();
+        String tempat_tinggal = input.nextLine(); // \n
         System.out.print("Masukkan Uang Tabungan (dollar): ");
         double tabungan = input.nextDouble();
+
+
+
 
         // analisa ciri-ciri
         String pangkat = "";
